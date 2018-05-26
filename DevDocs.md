@@ -1,5 +1,5 @@
 Development documentation
-* [Developer team]
+* [[Developer team]]
 * [Roadmap]
 * [Known Issues]
 * [Planned features]
