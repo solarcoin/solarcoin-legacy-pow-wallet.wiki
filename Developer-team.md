@@ -1,6 +1,6 @@
 * Justin
-** Team: Core Wallet
+  * Team: Core Wallet
 * Mika
-** Team: Mobile wallet
+  * Team: Mobile wallet
 * Andrew
-** Team: Website team
+  * Team: Website team
